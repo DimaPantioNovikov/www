@@ -1,0 +1,23 @@
+.conteiner{
+    text-align: center;
+}
+
+body{
+    margin:0;
+    font-family: Arial;
+    background: #f3f3f3;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:100vh;
+}
+
+button{
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 8px;
+    background: black;
+    padding: 10px 20px;
+}
